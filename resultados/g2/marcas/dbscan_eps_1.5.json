@@ -1,0 +1,351 @@
+{
+  "campana": "campanas/g2/dbscan_eps_1.5",
+  "tiempo_utc": "2026-12-03T06:00:49+00:00",
+  "plan_sha256": "93a8aa28132a3fde4927a1d9d45d90149c94ea3da1b0d3825880247b356debeb",
+  "bloques": {
+    "olist-sp-100-validation-042__s100042": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-061__s100061": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-030__s100030": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-046__s100046": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-053__s100053": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-035__s100035": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-050__s100050": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-062__s100062": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-040__s100040": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-032__s100032": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-021__s100021": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-002__s100002": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-052__s100052": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-025__s100025": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-043__s100043": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-033__s100033": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-004__s100004": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-034__s100034": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-037__s100037": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-010__s100010": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-013__s100013": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-041__s100041": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-054__s100054": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-015__s100015": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-011__s100011": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-024__s100024": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-014__s100014": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-049__s100049": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-023__s100023": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-031__s100031": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-048__s100048": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-045__s100045": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-027__s100027": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-005__s100005": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-055__s100055": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-051__s100051": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-047__s100047": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-001__s100001": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-012__s100012": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-038__s100038": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-022__s100022": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-009__s100009": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-016__s100016": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-003__s100003": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-057__s100057": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-044__s100044": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-028__s100028": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-059__s100059": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-026__s100026": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-019__s100019": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-007__s100007": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-036__s100036": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-000__s100000": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-017__s100017": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-008__s100008": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-039__s100039": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-018__s100018": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-060__s100060": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-063__s100063": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-006__s100006": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-020__s100020": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-056__s100056": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-029__s100029": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    },
+    "olist-sp-100-validation-058__s100058": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 0
+    }
+  },
+  "repetir": [],
+  "marcados": [],
+  "fraccion_marcados": 0.0,
+  "umbral_fraccion_marcados": 0.1,
+  "contaminada": false,
+  "por_motivo": {
+    "repetir": {},
+    "marcar": {}
+  },
+  "filas_ocupacion_no_medible": 0,
+  "umbrales": {
+    "umbral_ocupacion_previa": 0.06,
+    "segundos_verificacion_previa": 60,
+    "disco_min_gb": 15,
+    "ram_min_gb": 8,
+    "periodo_muestreo_s": 10,
+    "suspension_min_s": 2,
+    "factor_sonda_lenta": 1.25,
+    "cpu_pared_min": 0.85,
+    "fraccion_marcados_max_g2": 0.1,
+    "margen_ocupacion_procesadores": 1.5,
+    "segundos_min_ocupacion": 2.0,
+    "provisionales": true
+  }
+}

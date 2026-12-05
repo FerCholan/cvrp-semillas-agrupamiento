@@ -1,0 +1,114 @@
+{
+  "terminado_utc": "2026-12-04T00:59:13+00:00",
+  "exportaciones": {
+    "cvrplib": {
+      "zip": "campanas/evaluacion/cvrplib/exports/CVRP-V3-cvrplib-48a90ee09e53.zip",
+      "sha256": "2ee5a168d3ad25050d5da99a3a63f53a31a9c2eecf0c7c7b0af0897ff605b9ff"
+    },
+    "olist": {
+      "zip": "campanas/evaluacion/olist/exports/CVRP-V3-olist-16195743cd74.zip",
+      "sha256": "ccc7e3c5677fff4f0a5b915aa0a53c1fa460bab676263f61e3a17a7ee500c24c"
+    }
+  },
+  "planes_sha256": {
+    "cvrplib": "48a90ee09e53ab587da1ca865d782e87f47e58332142133ab3295439d1c31e90",
+    "olist": "16195743cd74e9aa07c5c9665fa665d9598b5352cf300dc9a1b36ba6300a004b"
+  },
+  "congelado": "resultados/evaluacion/CONGELADO_G3.json",
+  "analisis": "resultados/evaluacion/analisis",
+  "analisis_sha256": {
+    "bloques_v3.csv": "a91695ec63d09192bbe193f8ad2e077e5083dd01f78b441952b8dc075088f8aa",
+    "bosque_primarios.png": "d9a2efb3294ea856e38d66fe101481e473f184627f99af0a0a2ede9951b6aa82",
+    "contrastes_por_protocolo.csv": "3227ff9c1553a6a729003d6cbccec9f38262713a5e23e7335a34d2458c467d48",
+    "contrastes_primarios.csv": "833aba98a5380dc70f7f00b993c2d530ffa4df7a4f3899b5fed84f00d825300c",
+    "contrastes_primarios_sin_marcados.csv": "76a72fafdd0238a6a14319b930bcbdf3463de074048e64e69cc1c735ab20efdc",
+    "contrastes_secundarios.csv": "a7bff3371efab49e4d140d65d4d30492e316f5661993b6332c3175178db668da",
+    "corridas_v3.csv": "9ecd37de1782317980ae9dccce951de4d3c0857833d9fddb88a9e855120b4e6e",
+    "curvas_cvrplib_X.png": "f7ccd2756134ed15d24c182934e8f2c3b4212fffc55dac7581320b53f88c9134",
+    "curvas_nn1_rio-100.png": "43f9fb234c02ff7239531172999f0e65ae9ceca5266f024886318e3a815788db",
+    "curvas_nn1_rio-500.png": "8f995fd87fc701886a8e0ad3f7c83943f49c70ad58af017b5eb33e9de0c99656",
+    "curvas_nn1_sp-100.png": "e06530222b8a32467c0c346fe8a83de4d0c4d3bb9cf54a7184edc079700ce49c",
+    "curvas_nn1_sp-500.png": "a237138396c4d5cdd10847668a50d32e27ea09c6acbb1051d47694ec5a677891",
+    "curvas_nn1_X.png": "4f3b2e4a882e6178904adb6a2a1b1f3a055bdbb8ae31a341edc0fb6a84ef291f",
+    "curvas_olist_rio-100.png": "6c3979ffe158f9b3174b9c891bae1631dcef6e1626a904e14aa16ceb50b47cdc",
+    "curvas_olist_rio-500.png": "be297cd3eae58429b44236fcbb31a091eee6a44c3ae0b0ed5e124bb8ff38155d",
+    "curvas_olist_sp-100.png": "74e9d0bcb6c943d4ddf732d1ee872077bcb5bd7a2dc6739bb0a2fd7a21749002",
+    "curvas_olist_sp-500.png": "27be0f80d46503d97671531dfc9bea103936cc3dd9f6053335406f4d643b0a30",
+    "eventos_32b.csv": "f8e1d3523fe960ad5650be86bb8204463d7b239675dbd03561708c1258ce8cf5",
+    "factibilidad.csv": "26613b458a82b6c2cb3e7be4a4c35db6ec256413977780add6857a92e1102600",
+    "g4_earli.csv": "036cee41f294f5e98a49c2e9c355967baabd5101869241c8dfe662901f533c3a",
+    "INFORME_V3.md": "4ba7d22c3ec20311e154cb0be6a4739c0f2715eaf2b3243ba74e8c6beef38f27",
+    "inyeccion.csv": "2eaab19ed88a6c733e2743c97f586fa2fd08cef6dbfe79a64e0ea8383052bc84",
+    "margenes_32b.csv": "c0d808f5f0d24052e443f54bca096679ef060d898aff263ce656a3a556c73f6e",
+    "medias_condicionales.csv": "487c5f4c51f85495294d16fc4e2718a1202b49c4dcccb98ae6791283892b22b3",
+    "por_instancia.csv": "6e87ba7e175ea12a5378d9dc6b2b09766b34f4097c5639749f7e63ec45d3a7be",
+    "procedencia_analisis.json": "2d314b712ad78e4679eb419799bcc5df9e85c3e82ce672ca066d9fa9048518d3",
+    "puntos_control.csv": "9b3aeeb77977c64ecfecfab81306d75e9763d858ff30bbc6edb2d53071728a01",
+    "reproducibilidad.csv": "6cf5ec725041239c73906d675461722fe1b5902a5222ded29630c21648dc604a",
+    "sensibilidad_32b.csv": "08909e7bb96341c641c0a2a0ef89b26cc7129b902e4282395a45dfad30db7307",
+    "vistas_earli.csv": "a5002e4df92e502cb19599f7cd22a20accd1dde21e8e120df95d7650667f0df5"
+  },
+  "analisis_igual_al_congelado": true,
+  "hashes_analisis_usados": {
+    "analizar_v3.py": "0a2bca8b6b3a34e2fa566d2f172e69db4890dafcc79bdba5403d02c5df9440ac"
+  },
+  "bloques_fallidos_aceptados": {
+    "cvrplib": [],
+    "olist": []
+  },
+  "operacion": {
+    "carpeta": "resultados/evaluacion/operacion",
+    "archivos_sha256": {
+      "condiciones.jsonl": "eec84ea1f19522efd5262e2f324ec131b4b9df2bf357bc164597b4488d4ffbc3",
+      "cvrplib/ESTADO.json": "f7e93c3de2bc3e02dcc60324d635c3263efd7395da01d942f709b93307e0aa5b",
+      "cvrplib/marcas_condiciones.json": "00c5ea661cce01650932ce53f5b07f6886e4090851118755ba0eba771e292ed6",
+      "cvrplib/sesiones.jsonl": "34bf15c4fdf6f26c06aedcaf441189168a9c7e1e8004981b64516280fafa8e02",
+      "estabilidad.json": "7eec8e6e0bde748a540bd96297e4e1c700ad460300be568a11193267242a75df",
+      "olist/ESTADO.json": "3049733fb5c8b6c24c76e934407508de294889a53191ac8632bbf5dfa1f27281",
+      "olist/marcas_condiciones.json": "7319bbb97cfbd0196ffaeed7d79691f102449c8fad995ea12e61cb49152ff4c0",
+      "olist/sesiones.jsonl": "71eb82a9e74e2eb2db65658e7b50ef232082f00b3b63d016f2a5ed22904336e7",
+      "orquestacion.log": "8f8e0b4b48b8fcefeb10e589d0d11f84ca779f5765a067d4c986f7b18d72a790",
+      "verificaciones_previas/verificacion-20261203T124534331301Z.json": "081fd0f0dd4ca4a0a0e48ab4ebdb68736349ed248db839e4c4b786e5e93feddd"
+    },
+    "resumen": {
+      "cvrplib": {
+        "sesiones": 1,
+        "publicados_en_intento_mayor_que_1": {},
+        "invalidados": {},
+        "danados": {},
+        "marcados": [
+          "X-n261-k13__s203",
+          "X-n344-k43__s203"
+        ],
+        "repetir_pendientes": [],
+        "episodios_sin_corriente": 0
+      },
+      "olist": {
+        "sesiones": 1,
+        "publicados_en_intento_mayor_que_1": {},
+        "invalidados": {},
+        "danados": {},
+        "marcados": [
+          "olist-rio-100-test-014__s100014",
+          "olist-rio-100-test-015__s100015",
+          "olist-rio-500-test-010__s100010",
+          "olist-rio-500-test-012__s100012",
+          "olist-rio-500-test-017__s100017",
+          "olist-sp-100-test-018__s100018",
+          "olist-sp-100-test-024__s100024",
+          "olist-sp-100-test-044__s100044",
+          "olist-sp-100-test-047__s100047",
+          "olist-sp-100-test-057__s100057",
+          "olist-sp-500-test-000__s100000",
+          "olist-sp-500-test-008__s100008",
+          "olist-sp-500-test-011__s100011",
+          "olist-sp-500-test-015__s100015",
+          "olist-sp-500-test-039__s100039",
+          "olist-sp-500-test-111__s100111"
+        ],
+        "repetir_pendientes": [],
+        "episodios_sin_corriente": 0
+      }
+    }
+  }
+}

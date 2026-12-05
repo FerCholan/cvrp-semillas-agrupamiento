@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/afurculita/VehicleRoutingProblem",
+  "commit": "9b491d55ee8ea9e428b3405cbed43c95d3ef45fd",
+  "license": "GPL-3.0",
+  "snapshot": "src, LICENSE, README.md, pom.xml copied unchanged from the audited local snapshot",
+  "adaptation": "../../adaptaciones/acs",
+  "note": "Independent public ACS implementation; not GTG-ACO and not an original-paper reproduction."
+}

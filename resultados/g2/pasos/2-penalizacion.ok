@@ -1,0 +1,47 @@
+{
+  "terminado_utc": "2026-12-03T05:23:46+00:00",
+  "segundos": 2.0,
+  "nivel": "calibrada",
+  "brazo_def": "hgs+cal",
+  "decision": {
+    "estado": "decidido",
+    "estrato": "sp-500",
+    "n_pares": 16,
+    "n_pares_totales": 16,
+    "tasa_factible_6s": {
+      "hgs": 0.875,
+      "hgs+cal": 0.875
+    },
+    "diferencia_puntos": 0.0,
+    "resolucion_puntos": 6.25,
+    "empate_solo_exacto": true,
+    "regla_6s": "costo_medio_a_20s_en_subconjunto_comun",
+    "brazo_regla_6s": "hgs+cal",
+    "regla_aplicada": "costo_medio_a_20s_en_subconjunto_comun",
+    "n_comun_factible_20s": 14,
+    "costo_medio_20s": {
+      "hgs": 338753.507501186,
+      "hgs+cal": 338373.1498238285
+    },
+    "tasa_factible_20s": {
+      "hgs": 0.875,
+      "hgs+cal": 0.875
+    },
+    "factibles_20s": {
+      "hgs": {
+        "n": 16,
+        "factibles": 14
+      },
+      "hgs+cal": {
+        "n": 16,
+        "factibles": 14
+      }
+    },
+    "umbral_factible_20s": 0.9,
+    "ninguno_factible_20s": true,
+    "n_excluidas_32b": 0,
+    "excluidas_32b": [],
+    "nivel_elegido": "calibrada",
+    "brazo_elegido": "hgs+cal"
+  }
+}

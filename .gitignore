@@ -1,0 +1,11 @@
+# Datos externos: licencias CC BY-NC-SA 4.0 (Olist) y BSD-2 (OSRM). Se documentan por hash; no se versionan.
+externos/
+# Datos convertidos y salidas de corridas: grandes, se archivan con hashes en las exportaciones.
+datos_v3/
+campanas/
+# Artefactos de compilación, caché y registros.
+codigo/adaptaciones/acs/build*/
+**/__pycache__/
+*.pyc
+*.log
+campanas_humo/

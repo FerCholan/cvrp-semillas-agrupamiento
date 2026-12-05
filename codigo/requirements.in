@@ -1,0 +1,7 @@
+pyvrp==0.5.0
+vrplib==1.0.1
+numpy==1.26.4
+scipy==1.15.3
+scikit-learn==1.7.2
+threadpoolctl==3.6.0
+tomli==2.5.0

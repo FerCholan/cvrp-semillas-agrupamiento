@@ -1,0 +1,74 @@
+{
+  "terminado_utc": "2026-12-03T06:10:06+00:00",
+  "segundos": 2780.8,
+  "eps_factor": 1.0,
+  "decision": {
+    "estado": "decidido",
+    "estrato": "sp-100",
+    "brazo": "db8-hgs+cal",
+    "n_instancias": 64,
+    "candidatos_faltantes": [],
+    "tabla": [
+      {
+        "factor": 0.5,
+        "n": 64,
+        "infactibles_a_6s": 0,
+        "exceso_medio_pp": 0.2024903275367137,
+        "mediana_ips": 646.7046898830088,
+        "mediana_ips_ga": 651.9345297933139,
+        "bloques": 64,
+        "bloques_marcados": 0,
+        "marcados": []
+      },
+      {
+        "factor": 0.75,
+        "n": 64,
+        "infactibles_a_6s": 0,
+        "exceso_medio_pp": 0.1650647901308252,
+        "mediana_ips": 626.7113039421059,
+        "mediana_ips_ga": 632.7331057507931,
+        "bloques": 64,
+        "bloques_marcados": 0,
+        "marcados": []
+      },
+      {
+        "factor": 1.0,
+        "n": 64,
+        "infactibles_a_6s": 0,
+        "exceso_medio_pp": 0.06939177754600456,
+        "mediana_ips": 646.8494393039227,
+        "mediana_ips_ga": 652.2331902188578,
+        "bloques": 64,
+        "bloques_marcados": 0,
+        "marcados": []
+      },
+      {
+        "factor": 1.5,
+        "n": 64,
+        "infactibles_a_6s": 0,
+        "exceso_medio_pp": 0.23632317987959534,
+        "mediana_ips": 658.5140960507134,
+        "mediana_ips_ga": 664.3268642819651,
+        "bloques": 64,
+        "bloques_marcados": 0,
+        "marcados": []
+      },
+      {
+        "factor": 2.0,
+        "n": 64,
+        "infactibles_a_6s": 0,
+        "exceso_medio_pp": 0.18857009333647262,
+        "mediana_ips": 638.9939846952918,
+        "mediana_ips_ga": 646.0269536178293,
+        "bloques": 64,
+        "bloques_marcados": 0,
+        "marcados": []
+      }
+    ],
+    "factor_elegido": 1.0,
+    "extremo_de_la_rejilla": false,
+    "n_excluidas_32b": 0,
+    "excluidas_32b": [],
+    "regla": "menor exceso relativo medio a 6 s; empate (diferencia menor que 0,05 pp): el más cercano a 1 y, a igual distancia de 1, el menor; un extremo de la rejilla se acepta sin ampliarla"
+  }
+}

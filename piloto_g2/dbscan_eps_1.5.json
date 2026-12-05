@@ -1,0 +1,12 @@
+{
+  "banco": "olist",
+  "estratos": [{"npz": "C:/Users/iamja/CVRP-v3/datos_v3/olist/olist-sp-100-validation.npz", "ids": "0-63"}],
+  "brazos": ["db8-hgs+cal"],
+  "presupuesto_s": 6,
+  "puntos_control": [1, 6],
+  "eps_factor": 1.5,
+  "workers": 5,
+  "semilla_orden": 114,
+  "condiciones": "Piloto G2: eleccion del factor de DBSCAN (protocolo, seccion 10). Factor 1.5.",
+  "calentamiento": true
+}

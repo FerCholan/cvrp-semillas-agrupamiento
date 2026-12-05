@@ -1,0 +1,633 @@
+tipo,banco,estrato,brazo,t,n_corridas,n_factibles,tasa,prueba,n_instancias,solo_tratamiento,solo_control,dif_tasa_media,p_factibilidad,n_afectadas_32b
+,cvrplib,X,acs,2.0,36,29,0.805556,,,,,,,0
+,cvrplib,X,acs,8.0,36,29,0.805556,,,,,,,0
+,cvrplib,X,clarke-wright,2.0,12,6,0.5,,,,,,,0
+,cvrplib,X,clarke-wright,8.0,12,6,0.5,,,,,,,0
+,cvrplib,X,cw1-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,cw1-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db1-acs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db1-acs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db1-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db1-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db8-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,db8-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,hgs+cal,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,hgs+cal,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-acs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-acs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-hgs+cal,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km1-hgs+cal,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km8-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km8-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km8-hgs+cal,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,km8-hgs+cal,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,nn1-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,nn1-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc1-acs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc1-acs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc1-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc1-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc8-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rc8-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rs8-hgs,2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,rs8-hgs,8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[cw1-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[cw1-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[db1-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[db1-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[db8-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[db8-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km1-hgs+cal],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km1-hgs+cal],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km1-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km1-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km8-hgs+cal],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km8-hgs+cal],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km8-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[km8-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[nn1-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[nn1-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rc1-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rc1-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rc8-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rc8-hgs],8.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rs8-hgs],2.0,36,36,1.0,,,,,,,0
+,cvrplib,X,tiempo[rs8-hgs],8.0,36,36,1.0,,,,,,,0
+,olist,rio-100,acs,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,acs,6.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,clarke-wright-dirigido,1.0,32,8,0.25,,,,,,,0
+,olist,rio-100,clarke-wright-dirigido,6.0,32,8,0.25,,,,,,,0
+,olist,rio-100,cw1-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,cw1-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,db1-acs,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,db1-acs,6.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,db1-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,db1-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,db8-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,db8-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,hgs,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,hgs,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,km1-acs,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,km1-acs,6.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,km1-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,km1-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,km8-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,km8-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,nn1-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,nn1-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,rc1-acs,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,rc1-acs,6.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,rc1-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,rc1-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,rc8-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,rc8-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,rs8-hgs+cal,1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,rs8-hgs+cal,6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[cw1-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[cw1-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[db1-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[db1-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[db8-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[db8-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[km1-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[km1-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[km8-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[km8-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[nn1-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[nn1-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[rc1-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[rc1-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[rc8-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[rc8-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-100,tiempo[rs8-hgs+cal],1.0,32,31,0.96875,,,,,,,0
+,olist,rio-100,tiempo[rs8-hgs+cal],6.0,32,32,1.0,,,,,,,0
+,olist,rio-500,acs,1.0,32,24,0.75,,,,,,,0
+,olist,rio-500,acs,6.0,32,25,0.78125,,,,,,,0
+,olist,rio-500,clarke-wright-dirigido,1.0,32,0,0.0,,,,,,,0
+,olist,rio-500,clarke-wright-dirigido,6.0,32,0,0.0,,,,,,,0
+,olist,rio-500,cw1-hgs+cal,1.0,32,24,0.75,,,,,,,0
+,olist,rio-500,cw1-hgs+cal,6.0,32,25,0.78125,,,,,,,0
+,olist,rio-500,db1-acs,1.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,db1-acs,6.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,db1-hgs+cal,1.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,db1-hgs+cal,6.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,db8-hgs+cal,1.0,32,28,0.875,,,,,,,0
+,olist,rio-500,db8-hgs+cal,6.0,32,28,0.875,,,,,,,0
+,olist,rio-500,hgs,1.0,32,22,0.6875,,,,,,,0
+,olist,rio-500,hgs,6.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,hgs+cal,1.0,32,22,0.6875,,,,,,,0
+,olist,rio-500,hgs+cal,6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,km1-acs,1.0,32,26,0.8125,,,,,,,0
+,olist,rio-500,km1-acs,6.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,km1-hgs+cal,1.0,32,26,0.8125,,,,,,,0
+,olist,rio-500,km1-hgs+cal,6.0,32,27,0.84375,,,,,,,0
+,olist,rio-500,km8-hgs+cal,1.0,32,28,0.875,,,,,,,0
+,olist,rio-500,km8-hgs+cal,6.0,32,28,0.875,,,,,,,0
+,olist,rio-500,nn1-hgs+cal,1.0,32,25,0.78125,,,,,,,0
+,olist,rio-500,nn1-hgs+cal,6.0,32,26,0.8125,,,,,,,0
+,olist,rio-500,rc1-acs,1.0,32,24,0.75,,,,,,,0
+,olist,rio-500,rc1-acs,6.0,32,25,0.78125,,,,,,,0
+,olist,rio-500,rc1-hgs+cal,1.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,rc1-hgs+cal,6.0,32,25,0.78125,,,,,,,0
+,olist,rio-500,rc8-hgs+cal,1.0,32,28,0.875,,,,,,,0
+,olist,rio-500,rc8-hgs+cal,6.0,32,29,0.90625,,,,,,,0
+,olist,rio-500,rs8-hgs+cal,1.0,32,29,0.90625,,,,,,,0
+,olist,rio-500,rs8-hgs+cal,6.0,32,29,0.90625,,,,,,,0
+,olist,rio-500,tiempo[cw1-hgs+cal],1.0,32,21,0.65625,,,,,,,0
+,olist,rio-500,tiempo[cw1-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[db1-hgs+cal],1.0,32,22,0.6875,,,,,,,0
+,olist,rio-500,tiempo[db1-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[db8-hgs+cal],1.0,32,20,0.625,,,,,,,0
+,olist,rio-500,tiempo[db8-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[km1-hgs+cal],1.0,32,21,0.65625,,,,,,,0
+,olist,rio-500,tiempo[km1-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[km8-hgs+cal],1.0,32,19,0.59375,,,,,,,0
+,olist,rio-500,tiempo[km8-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[nn1-hgs+cal],1.0,32,22,0.6875,,,,,,,0
+,olist,rio-500,tiempo[nn1-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[rc1-hgs+cal],1.0,32,22,0.6875,,,,,,,0
+,olist,rio-500,tiempo[rc1-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[rc8-hgs+cal],1.0,32,21,0.65625,,,,,,,0
+,olist,rio-500,tiempo[rc8-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,rio-500,tiempo[rs8-hgs+cal],1.0,32,19,0.59375,,,,,,,0
+,olist,rio-500,tiempo[rs8-hgs+cal],6.0,32,23,0.71875,,,,,,,0
+,olist,sp-100,acs,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,acs,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,clarke-wright-dirigido,1.0,128,53,0.414062,,,,,,,0
+,olist,sp-100,clarke-wright-dirigido,6.0,128,53,0.414062,,,,,,,0
+,olist,sp-100,cw1-hgs+cal,1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,cw1-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db1-acs,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db1-acs,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db1-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db1-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db8-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,db8-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,hgs,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,hgs,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,hgs+cal,1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,km1-acs,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,km1-acs,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,km1-hgs+cal,1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,km1-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,km8-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,km8-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,nn1-hgs+cal,1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,nn1-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc1-acs,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc1-acs,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc1-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc1-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc8-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rc8-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rs8-hgs+cal,1.0,128,128,1.0,,,,,,,0
+,olist,sp-100,rs8-hgs+cal,6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[cw1-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[cw1-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[db1-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[db1-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[db8-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[db8-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[km1-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[km1-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[km8-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[km8-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[nn1-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[nn1-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[rc1-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[rc1-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[rc8-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[rc8-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-100,tiempo[rs8-hgs+cal],1.0,128,127,0.992188,,,,,,,0
+,olist,sp-100,tiempo[rs8-hgs+cal],6.0,128,128,1.0,,,,,,,0
+,olist,sp-500,acs,1.0,128,98,0.765625,,,,,,,0
+,olist,sp-500,acs,6.0,128,113,0.882812,,,,,,,0
+,olist,sp-500,clarke-wright-dirigido,1.0,128,0,0.0,,,,,,,0
+,olist,sp-500,clarke-wright-dirigido,6.0,128,0,0.0,,,,,,,0
+,olist,sp-500,cw1-hgs+cal,1.0,128,102,0.796875,,,,,,,0
+,olist,sp-500,cw1-hgs+cal,6.0,128,110,0.859375,,,,,,,0
+,olist,sp-500,db1-acs,1.0,128,111,0.867188,,,,,,,0
+,olist,sp-500,db1-acs,6.0,128,115,0.898438,,,,,,,0
+,olist,sp-500,db1-hgs+cal,1.0,128,112,0.875,,,,,,,0
+,olist,sp-500,db1-hgs+cal,6.0,128,114,0.890625,,,,,,,0
+,olist,sp-500,db8-hgs+cal,1.0,128,123,0.960938,,,,,,,0
+,olist,sp-500,db8-hgs+cal,6.0,128,123,0.960938,,,,,,,0
+,olist,sp-500,hgs,1.0,128,97,0.757812,,,,,,,0
+,olist,sp-500,hgs,6.0,128,107,0.835938,,,,,,,0
+,olist,sp-500,hgs+cal,1.0,128,93,0.726562,,,,,,,0
+,olist,sp-500,hgs+cal,6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,km1-acs,1.0,128,113,0.882812,,,,,,,0
+,olist,sp-500,km1-acs,6.0,128,118,0.921875,,,,,,,0
+,olist,sp-500,km1-hgs+cal,1.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,km1-hgs+cal,6.0,128,111,0.867188,,,,,,,0
+,olist,sp-500,km8-hgs+cal,1.0,128,120,0.9375,,,,,,,0
+,olist,sp-500,km8-hgs+cal,6.0,128,120,0.9375,,,,,,,0
+,olist,sp-500,nn1-hgs+cal,1.0,128,114,0.890625,,,,,,,0
+,olist,sp-500,nn1-hgs+cal,6.0,128,114,0.890625,,,,,,,0
+,olist,sp-500,rc1-acs,1.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,rc1-acs,6.0,128,116,0.90625,,,,,,,0
+,olist,sp-500,rc1-hgs+cal,1.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,rc1-hgs+cal,6.0,128,110,0.859375,,,,,,,0
+,olist,sp-500,rc8-hgs+cal,1.0,128,120,0.9375,,,,,,,0
+,olist,sp-500,rc8-hgs+cal,6.0,128,120,0.9375,,,,,,,0
+,olist,sp-500,rs8-hgs+cal,1.0,128,122,0.953125,,,,,,,0
+,olist,sp-500,rs8-hgs+cal,6.0,128,122,0.953125,,,,,,,0
+,olist,sp-500,tiempo[cw1-hgs+cal],1.0,128,86,0.671875,,,,,,,0
+,olist,sp-500,tiempo[cw1-hgs+cal],6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,tiempo[db1-hgs+cal],1.0,128,93,0.726562,,,,,,,0
+,olist,sp-500,tiempo[db1-hgs+cal],6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,tiempo[db8-hgs+cal],1.0,128,81,0.632812,,,,,,,0
+,olist,sp-500,tiempo[db8-hgs+cal],6.0,128,104,0.8125,,,,,,,0
+,olist,sp-500,tiempo[km1-hgs+cal],1.0,128,91,0.710938,,,,,,,0
+,olist,sp-500,tiempo[km1-hgs+cal],6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,tiempo[km8-hgs+cal],1.0,128,81,0.632812,,,,,,,0
+,olist,sp-500,tiempo[km8-hgs+cal],6.0,128,104,0.8125,,,,,,,0
+,olist,sp-500,tiempo[nn1-hgs+cal],1.0,128,92,0.71875,,,,,,,0
+,olist,sp-500,tiempo[nn1-hgs+cal],6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,tiempo[rc1-hgs+cal],1.0,128,92,0.71875,,,,,,,0
+,olist,sp-500,tiempo[rc1-hgs+cal],6.0,128,106,0.828125,,,,,,,0
+,olist,sp-500,tiempo[rc8-hgs+cal],1.0,128,83,0.648438,,,,,,,0
+,olist,sp-500,tiempo[rc8-hgs+cal],6.0,128,104,0.8125,,,,,,,0
+,olist,sp-500,tiempo[rs8-hgs+cal],1.0,128,79,0.617188,,,,,,,0
+,olist,sp-500,tiempo[rs8-hgs+cal],6.0,128,104,0.8125,,,,,,,0
+contraste,cvrplib,X,km1-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs vs tiempo[km1-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs vs rc1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs tiempo[db1-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs rc1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-hgs vs tiempo[rc1-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs tiempo[km8-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs rc8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs rs8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs km1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs tiempo[db8-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs rc8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs rs8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs db1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs tiempo[rc8-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs rs8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs rc1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs tiempo[nn1-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs rc1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs tiempo[cw1-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs rc1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rs8-hgs vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rs8-hgs vs tiempo[rs8-hgs],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,hgs+cal vs hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs hgs+cal,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs tiempo[km1-hgs+cal],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs km1-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs hgs+cal,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs tiempo[km8-hgs+cal],2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs km1-hgs+cal,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs km8-hgs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-acs vs acs,2.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,cvrplib,X,km1-acs vs rc1-acs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-acs vs acs,2.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,cvrplib,X,db1-acs vs rc1-acs,2.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-acs vs acs,2.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,cvrplib,X,km1-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs vs tiempo[km1-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs vs rc1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs tiempo[db1-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-hgs vs rc1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-hgs vs tiempo[rc1-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs tiempo[km8-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs rc8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs rs8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs vs km1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs tiempo[db8-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs rc8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs rs8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db8-hgs vs db1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs tiempo[rc8-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs rs8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc8-hgs vs rc1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs tiempo[nn1-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,nn1-hgs vs rc1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs tiempo[cw1-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,cw1-hgs vs rc1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rs8-hgs vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rs8-hgs vs tiempo[rs8-hgs],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,hgs+cal vs hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs hgs+cal,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs tiempo[km1-hgs+cal],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-hgs+cal vs km1-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs hgs+cal,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs tiempo[km8-hgs+cal],8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs km1-hgs+cal,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km8-hgs+cal vs km8-hgs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,km1-acs vs acs,8.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,cvrplib,X,km1-acs vs rc1-acs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,db1-acs vs acs,8.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,cvrplib,X,db1-acs vs rc1-acs,8.0,36,,,wilcoxon_tasas_por_instancia,12,0,0,0.0,1.0,
+contraste,cvrplib,X,rc1-acs vs acs,8.0,36,,,wilcoxon_tasas_por_instancia,12,7,0,0.194444,0.25,
+contraste,olist,rio-100,hgs+cal vs hgs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs tiempo[km1-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs tiempo[db1-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-hgs+cal vs tiempo[rc1-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs tiempo[km8-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs rc8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs km1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs tiempo[db8-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs rc8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs db1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs tiempo[rc8-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs tiempo[nn1-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs tiempo[cw1-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rs8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rs8-hgs+cal vs tiempo[rs8-hgs+cal],1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-acs vs acs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-acs vs rc1-acs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-acs vs acs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-acs vs rc1-acs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-acs vs acs,1.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,hgs+cal vs hgs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs tiempo[km1-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs tiempo[db1-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-hgs+cal vs tiempo[rc1-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs tiempo[km8-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs rc8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km8-hgs+cal vs km1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs tiempo[db8-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs rc8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db8-hgs+cal vs db1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs tiempo[rc8-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc8-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs tiempo[nn1-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,nn1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs tiempo[cw1-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,cw1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rs8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rs8-hgs+cal vs tiempo[rs8-hgs+cal],6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-acs vs acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,km1-acs vs rc1-acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-acs vs acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,db1-acs vs rc1-acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-100,rc1-acs vs acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-500,hgs+cal vs hgs,1.0,32,,,mcnemar_exacto,32,2,2,,1.0,
+contraste,olist,rio-500,km1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,km1-hgs+cal vs tiempo[km1-hgs+cal],1.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,km1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,4,1,,0.375,
+contraste,olist,rio-500,db1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,db1-hgs+cal vs tiempo[db1-hgs+cal],1.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,db1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,rc1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,2,1,,1.0,
+contraste,olist,rio-500,rc1-hgs+cal vs tiempo[rc1-hgs+cal],1.0,32,,,mcnemar_exacto,32,2,1,,1.0,
+contraste,olist,rio-500,km8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,km8-hgs+cal vs tiempo[km8-hgs+cal],1.0,32,,,mcnemar_exacto,32,9,0,,0.00390625,
+contraste,olist,rio-500,km8-hgs+cal vs rc8-hgs+cal,1.0,32,,,mcnemar_exacto,32,2,2,,1.0,
+contraste,olist,rio-500,km8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,1,,1.0,
+contraste,olist,rio-500,km8-hgs+cal vs km1-hgs+cal,1.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,db8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,db8-hgs+cal vs tiempo[db8-hgs+cal],1.0,32,,,mcnemar_exacto,32,8,0,,0.0078125,
+contraste,olist,rio-500,db8-hgs+cal vs rc8-hgs+cal,1.0,32,,,mcnemar_exacto,32,1,1,,1.0,
+contraste,olist,rio-500,db8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,0,1,,1.0,
+contraste,olist,rio-500,db8-hgs+cal vs db1-hgs+cal,1.0,32,,,mcnemar_exacto,32,1,0,,1.0,
+contraste,olist,rio-500,rc8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,rc8-hgs+cal vs tiempo[rc8-hgs+cal],1.0,32,,,mcnemar_exacto,32,7,0,,0.015625,
+contraste,olist,rio-500,rc8-hgs+cal vs rs8-hgs+cal,1.0,32,,,mcnemar_exacto,32,1,2,,1.0,
+contraste,olist,rio-500,rc8-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,nn1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,nn1-hgs+cal vs tiempo[nn1-hgs+cal],1.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,nn1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,cw1-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,3,1,,0.625,
+contraste,olist,rio-500,cw1-hgs+cal vs tiempo[cw1-hgs+cal],1.0,32,,,mcnemar_exacto,32,4,1,,0.375,
+contraste,olist,rio-500,cw1-hgs+cal vs rc1-hgs+cal,1.0,32,,,mcnemar_exacto,32,2,1,,1.0,
+contraste,olist,rio-500,rs8-hgs+cal vs hgs+cal,1.0,32,,,mcnemar_exacto,32,7,0,,0.015625,
+contraste,olist,rio-500,rs8-hgs+cal vs tiempo[rs8-hgs+cal],1.0,32,,,mcnemar_exacto,32,10,0,,0.001953125,
+contraste,olist,rio-500,km1-acs vs acs,1.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,km1-acs vs rc1-acs,1.0,32,,,mcnemar_exacto,32,3,1,,0.625,
+contraste,olist,rio-500,db1-acs vs acs,1.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,db1-acs vs rc1-acs,1.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,rc1-acs vs acs,1.0,32,,,mcnemar_exacto,32,1,1,,1.0,
+contraste,olist,rio-500,hgs+cal vs hgs,6.0,32,,,mcnemar_exacto,32,0,4,,0.125,
+contraste,olist,rio-500,km1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,km1-hgs+cal vs tiempo[km1-hgs+cal],6.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,km1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,db1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,db1-hgs+cal vs tiempo[db1-hgs+cal],6.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,db1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,rc1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,rc1-hgs+cal vs tiempo[rc1-hgs+cal],6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,km8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,km8-hgs+cal vs tiempo[km8-hgs+cal],6.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,km8-hgs+cal vs rc8-hgs+cal,6.0,32,,,mcnemar_exacto,32,1,2,,1.0,
+contraste,olist,rio-500,km8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,1,,1.0,
+contraste,olist,rio-500,km8-hgs+cal vs km1-hgs+cal,6.0,32,,,mcnemar_exacto,32,1,0,,1.0,
+contraste,olist,rio-500,db8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,db8-hgs+cal vs tiempo[db8-hgs+cal],6.0,32,,,mcnemar_exacto,32,5,0,,0.0625,
+contraste,olist,rio-500,db8-hgs+cal vs rc8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,1,,1.0,
+contraste,olist,rio-500,db8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,1,,1.0,
+contraste,olist,rio-500,db8-hgs+cal vs db1-hgs+cal,6.0,32,,,mcnemar_exacto,32,1,0,,1.0,
+contraste,olist,rio-500,rc8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,rc8-hgs+cal vs tiempo[rc8-hgs+cal],6.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,rc8-hgs+cal vs rs8-hgs+cal,6.0,32,,,mcnemar_exacto,32,1,1,,1.0,
+contraste,olist,rio-500,rc8-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,4,0,,0.125,
+contraste,olist,rio-500,nn1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,nn1-hgs+cal vs tiempo[nn1-hgs+cal],6.0,32,,,mcnemar_exacto,32,3,0,,0.25,
+contraste,olist,rio-500,nn1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,1,0,,1.0,
+contraste,olist,rio-500,cw1-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,cw1-hgs+cal vs tiempo[cw1-hgs+cal],6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,cw1-hgs+cal vs rc1-hgs+cal,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,rio-500,rs8-hgs+cal vs hgs+cal,6.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,rs8-hgs+cal vs tiempo[rs8-hgs+cal],6.0,32,,,mcnemar_exacto,32,6,0,,0.03125,
+contraste,olist,rio-500,km1-acs vs acs,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,km1-acs vs rc1-acs,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,db1-acs vs acs,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,db1-acs vs rc1-acs,6.0,32,,,mcnemar_exacto,32,2,0,,0.5,
+contraste,olist,rio-500,rc1-acs vs acs,6.0,32,,,mcnemar_exacto,32,0,0,,1.0,
+contraste,olist,sp-100,hgs+cal vs hgs,1.0,128,,,mcnemar_exacto,128,0,1,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs tiempo[km1-hgs+cal],1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,1,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs tiempo[db1-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,rc1-hgs+cal vs tiempo[rc1-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs tiempo[km8-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs rc8-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs km1-hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs tiempo[db8-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs rc8-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs db1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs tiempo[rc8-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs tiempo[nn1-hgs+cal],1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,1,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs tiempo[cw1-hgs+cal],1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,0,1,,1.0,
+contraste,olist,sp-100,rs8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,rs8-hgs+cal vs tiempo[rs8-hgs+cal],1.0,128,,,mcnemar_exacto,128,1,0,,1.0,
+contraste,olist,sp-100,km1-acs vs acs,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-acs vs rc1-acs,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-acs vs acs,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-acs vs rc1-acs,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc1-acs vs acs,1.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-acs vs acs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-acs vs rc1-acs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs rc8-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-acs vs acs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-acs vs rc1-acs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs rc8-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,hgs+cal vs hgs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs tiempo[km1-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs tiempo[db1-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc1-hgs+cal vs tiempo[rc1-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs tiempo[km8-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,km8-hgs+cal vs km1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs tiempo[db8-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,db8-hgs+cal vs db1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs tiempo[rc8-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc8-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs tiempo[nn1-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,nn1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs tiempo[cw1-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,cw1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rs8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rs8-hgs+cal vs tiempo[rs8-hgs+cal],6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-100,rc1-acs vs acs,6.0,128,,,mcnemar_exacto,128,0,0,,1.0,
+contraste,olist,sp-500,hgs+cal vs hgs,1.0,128,,,mcnemar_exacto,128,5,9,,0.4239501953125,
+contraste,olist,sp-500,km1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,17,4,,0.007197380065917969,
+contraste,olist,sp-500,km1-hgs+cal vs tiempo[km1-hgs+cal],1.0,128,,,mcnemar_exacto,128,19,4,,0.002599477767944336,
+contraste,olist,sp-500,km1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,6,6,,1.0,
+contraste,olist,sp-500,db1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,21,2,,6.604194641113281e-05,
+contraste,olist,sp-500,db1-hgs+cal vs tiempo[db1-hgs+cal],1.0,128,,,mcnemar_exacto,128,21,2,,6.604194641113281e-05,
+contraste,olist,sp-500,db1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,8,2,,0.109375,
+contraste,olist,sp-500,rc1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,16,3,,0.004425048828125,
+contraste,olist,sp-500,rc1-hgs+cal vs tiempo[rc1-hgs+cal],1.0,128,,,mcnemar_exacto,128,17,3,,0.0025768280029296875,
+contraste,olist,sp-500,km8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,27,0,,1.4901161193847656e-08,
+contraste,olist,sp-500,km8-hgs+cal vs tiempo[km8-hgs+cal],1.0,128,,,mcnemar_exacto,128,39,0,,3.637978807091713e-12,
+contraste,olist,sp-500,km8-hgs+cal vs rc8-hgs+cal,1.0,128,,,mcnemar_exacto,128,1,1,,1.0,
+contraste,olist,sp-500,km8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,1,3,,0.625,
+contraste,olist,sp-500,km8-hgs+cal vs km1-hgs+cal,1.0,128,,,mcnemar_exacto,128,14,0,,0.0001220703125,
+contraste,olist,sp-500,db8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,30,0,,1.862645149230957e-09,
+contraste,olist,sp-500,db8-hgs+cal vs tiempo[db8-hgs+cal],1.0,128,,,mcnemar_exacto,128,42,0,,4.547473508864641e-13,
+contraste,olist,sp-500,db8-hgs+cal vs rc8-hgs+cal,1.0,128,,,mcnemar_exacto,128,3,0,,0.25,
+contraste,olist,sp-500,db8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,2,1,,1.0,
+contraste,olist,sp-500,db8-hgs+cal vs db1-hgs+cal,1.0,128,,,mcnemar_exacto,128,11,0,,0.0009765625,
+contraste,olist,sp-500,rc8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,27,0,,1.4901161193847656e-08,
+contraste,olist,sp-500,rc8-hgs+cal vs tiempo[rc8-hgs+cal],1.0,128,,,mcnemar_exacto,128,37,0,,1.4551915228366852e-11,
+contraste,olist,sp-500,rc8-hgs+cal vs rs8-hgs+cal,1.0,128,,,mcnemar_exacto,128,1,3,,0.625,
+contraste,olist,sp-500,rc8-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,14,0,,0.0001220703125,
+contraste,olist,sp-500,nn1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,21,0,,9.5367431640625e-07,
+contraste,olist,sp-500,nn1-hgs+cal vs tiempo[nn1-hgs+cal],1.0,128,,,mcnemar_exacto,128,22,0,,4.76837158203125e-07,
+contraste,olist,sp-500,nn1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,9,1,,0.021484375,
+contraste,olist,sp-500,cw1-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,13,4,,0.049041748046875,
+contraste,olist,sp-500,cw1-hgs+cal vs tiempo[cw1-hgs+cal],1.0,128,,,mcnemar_exacto,128,18,2,,0.0004024505615234375,
+contraste,olist,sp-500,cw1-hgs+cal vs rc1-hgs+cal,1.0,128,,,mcnemar_exacto,128,4,8,,0.3876953125,
+contraste,olist,sp-500,rs8-hgs+cal vs hgs+cal,1.0,128,,,mcnemar_exacto,128,29,0,,3.725290298461914e-09,
+contraste,olist,sp-500,rs8-hgs+cal vs tiempo[rs8-hgs+cal],1.0,128,,,mcnemar_exacto,128,43,0,,2.2737367544323206e-13,
+contraste,olist,sp-500,km1-acs vs acs,1.0,128,,,mcnemar_exacto,128,16,1,,0.000274658203125,
+contraste,olist,sp-500,km1-acs vs rc1-acs,1.0,128,,,mcnemar_exacto,128,8,1,,0.0390625,
+contraste,olist,sp-500,db1-acs vs acs,1.0,128,,,mcnemar_exacto,128,13,0,,0.000244140625,
+contraste,olist,sp-500,db1-acs vs rc1-acs,1.0,128,,,mcnemar_exacto,128,8,3,,0.2265625,
+contraste,olist,sp-500,rc1-acs vs acs,1.0,128,,,mcnemar_exacto,128,9,1,,0.021484375,
+contraste,olist,sp-500,db8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,17,0,,1.52587890625e-05,
+contraste,olist,sp-500,db8-hgs+cal vs rc8-hgs+cal,6.0,128,,,mcnemar_exacto,128,3,0,,0.25,
+contraste,olist,sp-500,km8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,14,0,,0.0001220703125,
+contraste,olist,sp-500,km8-hgs+cal vs rc8-hgs+cal,6.0,128,,,mcnemar_exacto,128,1,1,,1.0,
+contraste,olist,sp-500,hgs+cal vs hgs,6.0,128,,,mcnemar_exacto,128,3,4,,1.0,
+contraste,olist,sp-500,km1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,5,0,,0.0625,
+contraste,olist,sp-500,km1-hgs+cal vs tiempo[km1-hgs+cal],6.0,128,,,mcnemar_exacto,128,5,0,,0.0625,
+contraste,olist,sp-500,km1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,3,2,,1.0,
+contraste,olist,sp-500,db1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,8,0,,0.0078125,
+contraste,olist,sp-500,db1-hgs+cal vs tiempo[db1-hgs+cal],6.0,128,,,mcnemar_exacto,128,8,0,,0.0078125,
+contraste,olist,sp-500,db1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,5,1,,0.21875,
+contraste,olist,sp-500,rc1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,6,2,,0.2890625,
+contraste,olist,sp-500,rc1-hgs+cal vs tiempo[rc1-hgs+cal],6.0,128,,,mcnemar_exacto,128,6,2,,0.2890625,
+contraste,olist,sp-500,km8-hgs+cal vs tiempo[km8-hgs+cal],6.0,128,,,mcnemar_exacto,128,16,0,,3.0517578125e-05,
+contraste,olist,sp-500,km8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,1,3,,0.625,
+contraste,olist,sp-500,km8-hgs+cal vs km1-hgs+cal,6.0,128,,,mcnemar_exacto,128,9,0,,0.00390625,
+contraste,olist,sp-500,db8-hgs+cal vs tiempo[db8-hgs+cal],6.0,128,,,mcnemar_exacto,128,19,0,,3.814697265625e-06,
+contraste,olist,sp-500,db8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,2,1,,1.0,
+contraste,olist,sp-500,db8-hgs+cal vs db1-hgs+cal,6.0,128,,,mcnemar_exacto,128,9,0,,0.00390625,
+contraste,olist,sp-500,rc8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,14,0,,0.0001220703125,
+contraste,olist,sp-500,rc8-hgs+cal vs tiempo[rc8-hgs+cal],6.0,128,,,mcnemar_exacto,128,16,0,,3.0517578125e-05,
+contraste,olist,sp-500,rc8-hgs+cal vs rs8-hgs+cal,6.0,128,,,mcnemar_exacto,128,1,3,,0.625,
+contraste,olist,sp-500,rc8-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,10,0,,0.001953125,
+contraste,olist,sp-500,nn1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,8,0,,0.0078125,
+contraste,olist,sp-500,nn1-hgs+cal vs tiempo[nn1-hgs+cal],6.0,128,,,mcnemar_exacto,128,8,0,,0.0078125,
+contraste,olist,sp-500,nn1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,5,1,,0.21875,
+contraste,olist,sp-500,cw1-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,4,0,,0.125,
+contraste,olist,sp-500,cw1-hgs+cal vs tiempo[cw1-hgs+cal],6.0,128,,,mcnemar_exacto,128,4,0,,0.125,
+contraste,olist,sp-500,cw1-hgs+cal vs rc1-hgs+cal,6.0,128,,,mcnemar_exacto,128,3,3,,1.0,
+contraste,olist,sp-500,rs8-hgs+cal vs hgs+cal,6.0,128,,,mcnemar_exacto,128,16,0,,3.0517578125e-05,
+contraste,olist,sp-500,rs8-hgs+cal vs tiempo[rs8-hgs+cal],6.0,128,,,mcnemar_exacto,128,18,0,,7.62939453125e-06,
+contraste,olist,sp-500,km1-acs vs acs,6.0,128,,,mcnemar_exacto,128,5,0,,0.0625,
+contraste,olist,sp-500,km1-acs vs rc1-acs,6.0,128,,,mcnemar_exacto,128,3,1,,0.625,
+contraste,olist,sp-500,db1-acs vs acs,6.0,128,,,mcnemar_exacto,128,2,0,,0.5,
+contraste,olist,sp-500,db1-acs vs rc1-acs,6.0,128,,,mcnemar_exacto,128,2,3,,1.0,
+contraste,olist,sp-500,rc1-acs vs acs,6.0,128,,,mcnemar_exacto,128,3,0,,0.25,

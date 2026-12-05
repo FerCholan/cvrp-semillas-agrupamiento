@@ -1,0 +1,49 @@
+{
+  "descripcion": "Cifras de EARLI (Greenberg et al., 2025) para la compuerta G4, que es descriptiva (registro c10.11 del protocolo). Las transcribe el autor antes de G3 (decisión D-4 de la auditoría previa a G2); mientras falte alguna, orquestar_v3.py no congela G3. El SHA-256 de este archivo queda en CONGELADO_G3.json (earli_referencia_sha256).",
+  "estado": "transcrito el 01/12/2026 (D-4, registro c10.19 del protocolo)",
+  "fuente": {
+    "referencia": "arXiv 2504.06126",
+    "version": "v2 (revisada el 20/09/2025; PDF de https://arxiv.org/pdf/2504.06126v2 fechado el 18/09/2025, SHA-256 753694f3d25a9342121a3a3be14a9b842a6c2b1a8aa663c97fc355ccfeb3268c)",
+    "tabla_o_figura": "Extended Data, figuras 'Average cost gaps for 500 customers' y 'Average cost gaps for 100 customers', fila HGS, paneles 'Sao Paulo (500)' y 'Sao Paulo (100)'. El artículo no publica tablas con estas cifras: solo curvas.",
+    "pagina": "26 (500 clientes) y 27 (100 clientes) del PDF"
+  },
+  "transcrito_por": "Lectura digitalizada con verificacion/earli_lectura/digitalizar_earli.py, adoptada por el autor como su transcripción (D-4).",
+  "fecha_transcripcion": "2026-12-01",
+  "presupuestos_s": [
+    1,
+    6,
+    20
+  ],
+  "estratos": [
+    "sp-100",
+    "sp-500"
+  ],
+  "brecha_hgs_def": {
+    "sp-100": {
+      "1": 0.71,
+      "6": 0.15,
+      "20": 0.0
+    },
+    "sp-500": {
+      "1": 18.4,
+      "6": 14.28,
+      "20": 5.4
+    }
+  },
+  "efecto_vecino_mas_cercano": {
+    "sp-100": {},
+    "sp-500": {
+      "1": -3.62,
+      "6": -0.69
+    }
+  },
+  "convencion_signo": "Fijada el 01/12/2026 (registro c10.11 del protocolo, nota del 01/12/2026): efecto_vecino_mas_cercano lleva el signo de la convención del HL del análisis (vecino más cercano menos HGS por defecto): negativo si el vecino más cercano mejora frente a HGS por defecto (menos brecha o menos tiempo) y positivo si empeora, en la unidad del artículo. Si EARLI publica una aceleración o una mejora como número positivo, se transcribe con signo negativo. analizar_v3.py compara el signo del HL con el de esta cifra (coincide_direccion de g4_earli.csv).",
+  "notas": "brecha_hgs_def: brecha media de HGS por defecto por estrato y presupuesto, tal como la publica EARLI. efecto_vecino_mas_cercano: efecto relativo del vecino más cercano frente a HGS por defecto por estrato y presupuesto, con su signo. Usar la unidad del artículo (por ejemplo, puntos porcentuales de brecha) y anotarla aquí. Formato que lee analizar_v3.py (G4, I13): brecha_hgs_def y efecto_vecino_mas_cercano son {estrato: {segundos: valor}}, con el estrato como en el análisis y los segundos del presupuesto como texto, por ejemplo {\"sp-100\": {\"1\": 2.5, \"6\": 1.2}, \"sp-500\": {\"6\": 3.0}}; una cifra que falta o no es un número queda vacía en g4_earli.csv.",
+  "unidad": "puntos porcentuales de brecha de costo del artículo: costo / mejor conocido - 1, donde el mejor conocido es el menor costo entre todos los solvers, inicializaciones y presupuestos de EARLI (p. 18), promediado sobre las instancias factibles para todos los métodos de la figura (p. 19)",
+  "incertidumbre": {
+    "sp-500": "un píxel equivale a 0,125 pp; las curvas default, TNT y QBL se superponen dentro de unos 0,5 pp (se usa su fila mediana)",
+    "sp-100": "un píxel equivale a 0,056 pp; EARLI está dibujado encima y las demás curvas quedan a menos de 0,2 pp; la lectura excluye el trazo verde de EARLI y la banda sombreada"
+  },
+  "vacios": "efecto_vecino_mas_cercano queda vacío en SP-100 (1, 6 y 20 s) y en SP-500 a 20 s porque la curva Nearest no se distingue de la de HGS por defecto a la resolución de la figura: EARLI no permite fijar un signo ahí, y transcribir 0 diría 'nula', que es otra afirmación. brecha_hgs_def de SP-100 a 20 s es 0,0 por lectura visual: la curva coincide con el eje superior (menos de 0,1 pp) y el script no separa el trazo del marco.",
+  "validacion": "Con las lecturas de SP-500 a 6 s (HGS por defecto 14,28 %, EARLI 5,59 %), la mejora relativa de costo es (0,1428 - 0,0559) / 1,1428 = 7,6 %; el texto (p. 5) dice 7,7 %. La calibración de los ejes coincide con el artículo dentro de 0,1 puntos."
+}

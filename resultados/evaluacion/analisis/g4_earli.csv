@@ -1,0 +1,5 @@
+banco,estrato,t,en_criterio_g4,control,brazo_nn1,n,hl_nn1,ic_hl_lo,ic_hl_hi,decision,direccion,brecha_media_def,n_brecha_media_def,brecha_media_def_comun,n_comun,efecto_relativo,earli_brecha_hgs_def,earli_efecto_vecino,direccion_earli,coincide_direccion
+olist,sp-100,1.0,True,hgs+cal,nn1-hgs+cal,128,-0.011818,-0.068367,0.039241,sin efecto práctico,negativa,1.180458,128,0.402351,127,-0.010011,0.71,,,
+olist,sp-100,6.0,True,hgs+cal,nn1-hgs+cal,128,0.0,-0.003805,0.0,sin efecto práctico,nula,-0.0661,128,-0.0661,128,-0.0,0.15,,,
+olist,sp-500,1.0,True,hgs+cal,nn1-hgs+cal,128,-1.132861,-2.549686,-0.20076,inconcluso,negativa,35.603821,128,11.3687,93,-0.031819,18.4,-3.62,negativa,True
+olist,sp-500,6.0,True,hgs+cal,nn1-hgs+cal,128,0.076692,-0.216587,0.345847,sin efecto práctico,positiva,20.520123,128,4.0243,106,0.003737,14.28,-0.69,negativa,False

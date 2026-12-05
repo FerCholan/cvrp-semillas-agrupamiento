@@ -1,0 +1,52 @@
+{
+  "banco": "cvrplib",
+  "instancias": [
+    "X-n181-k23",
+    "X-n120-k6",
+    "X-n125-k30",
+    "X-n134-k13",
+    "X-n242-k48",
+    "X-n219-k73",
+    "X-n261-k13",
+    "X-n280-k17",
+    "X-n303-k21",
+    "X-n344-k43",
+    "X-n351-k40",
+    "X-n322-k28"
+  ],
+  "replicas": [
+    201,
+    202,
+    203
+  ],
+  "brazos": [
+    "hgs",
+    "km1-hgs",
+    "db1-hgs",
+    "rc1-hgs",
+    "km8-hgs",
+    "db8-hgs",
+    "rc8-hgs",
+    "nn1-hgs",
+    "cw1-hgs",
+    "rs8-hgs",
+    "hgs+cal",
+    "km1-hgs+cal",
+    "km8-hgs+cal",
+    "acs",
+    "km1-acs",
+    "db1-acs",
+    "rc1-acs",
+    "clarke-wright"
+  ],
+  "presupuesto_s": 9,
+  "puntos_control": [
+    2,
+    8
+  ],
+  "eps_factor": 1.0,
+  "workers": 1,
+  "semilla_orden": 201,
+  "condiciones": "Evaluación v3 CVRPLIB X: 12 instancias, réplicas 201 a 203, flota ajustada, factor de DBSCAN 1,0.",
+  "calentamiento": true
+}

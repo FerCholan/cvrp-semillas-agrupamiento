@@ -1,0 +1,12 @@
+{
+  "banco": "cvrplib",
+  "instancias": ["X-n120-k6", "X-n351-k40"],
+  "replicas": [101, 102],
+  "presupuesto_s": 20,
+  "puntos_control": [2, 8, 20],
+  "eps_factor": 1.0,
+  "workers": 5,
+  "semilla_orden": 122,
+  "condiciones": "Piloto G2: fidelidad del tratamiento con todos los brazos de CVRPLIB; semillas 101 y 102, fuera de la evaluacion.",
+  "calentamiento": true
+}

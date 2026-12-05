@@ -1,0 +1,13 @@
+{
+  "banco": "cvrplib",
+  "instancias": ["X-n120-k6", "X-n181-k23", "X-n242-k48", "X-n280-k17", "X-n322-k28", "X-n351-k40"],
+  "replicas": [101],
+  "brazos": ["hgs"],
+  "presupuesto_s": 20,
+  "puntos_control": [2, 8, 20],
+  "eps_factor": 1.0,
+  "workers": 6,
+  "semilla_orden": 102,
+  "condiciones": "Piloto G2: calibracion de procesos paralelos en CVRPLIB (solo rendimiento; sin ajuste de parametros).",
+  "calentamiento": true
+}

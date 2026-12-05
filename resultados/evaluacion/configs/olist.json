@@ -1,0 +1,111 @@
+{
+  "banco": "olist",
+  "estratos": [
+    {
+      "npz": "%USERPROFILE%/CVRP-v3/datos_v3/olist/olist-sp-100-test.npz",
+      "ids": "0-127"
+    },
+    {
+      "npz": "%USERPROFILE%/CVRP-v3/datos_v3/olist/olist-sp-500-test.npz",
+      "ids": "0-127"
+    },
+    {
+      "npz": "%USERPROFILE%/CVRP-v3/datos_v3/olist/olist-rio-100-test.npz",
+      "ids": "0-31"
+    },
+    {
+      "npz": "%USERPROFILE%/CVRP-v3/datos_v3/olist/olist-rio-500-test.npz",
+      "ids": "0-31"
+    }
+  ],
+  "brazos": [
+    "hgs+cal",
+    "km1-hgs+cal",
+    "db1-hgs+cal",
+    "rc1-hgs+cal",
+    "km8-hgs+cal",
+    "db8-hgs+cal",
+    "rc8-hgs+cal",
+    "nn1-hgs+cal",
+    "cw1-hgs+cal",
+    "rs8-hgs+cal",
+    "acs",
+    "km1-acs",
+    "db1-acs",
+    "rc1-acs",
+    "clarke-wright-dirigido",
+    "hgs"
+  ],
+  "presupuesto_s": 7,
+  "puntos_control": [
+    1,
+    6
+  ],
+  "eps_factor": 1.0,
+  "workers": 1,
+  "semilla_orden": 202,
+  "condiciones": "Evaluación v3 Olist (protocolo 4.2): nivel de penalización calibrada, factor de DBSCAN 1.0, decisiones de G2.",
+  "calentamiento": true,
+  "familia_primaria": [
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km8-hgs+cal",
+      "control": "hgs+cal"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db8-hgs+cal",
+      "control": "hgs+cal"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km8-hgs+cal",
+      "control": "rc8-hgs+cal"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db8-hgs+cal",
+      "control": "rc8-hgs+cal"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km1-acs",
+      "control": "acs"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db1-acs",
+      "control": "acs"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km1-acs",
+      "control": "rc1-acs"
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db1-acs",
+      "control": "rc1-acs"
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "km8-hgs+cal",
+      "control": "hgs+cal"
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "db8-hgs+cal",
+      "control": "hgs+cal"
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "km8-hgs+cal",
+      "control": "rc8-hgs+cal"
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "db8-hgs+cal",
+      "control": "rc8-hgs+cal"
+    }
+  ]
+}

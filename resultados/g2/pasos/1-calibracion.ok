@@ -1,0 +1,52 @@
+{
+  "terminado_utc": "2026-12-02T14:49:25+00:00",
+  "segundos": 0.1,
+  "P_olist": 1,
+  "P_cvrplib": 1,
+  "intentos": {
+    "olist": [
+      {
+        "archivo": "campanas/g2/calibracion_olist/calibracion-20261202T121327092705Z.json",
+        "sha256": "a4cb02d6fac747ed1d3ab791202593dcf1f07044e06348c75960b1cce76ffe1b",
+        "intento": 1,
+        "coherente": true,
+        "coherencia": 0.011866228548735702,
+        "motivos_incoherencia": [],
+        "P_elegido": 1,
+        "tiempo_utc": "2026-12-02T06:21:00.958172+00:00"
+      },
+      {
+        "archivo": "campanas/g2/calibracion_olist/calibracion.json",
+        "sha256": "aa9ab2c39388a5f391af5e9bf2656ee42c26c4732f87340b1b9717dacdda163f",
+        "intento": 2,
+        "coherente": true,
+        "coherencia": 0.010263375595729374,
+        "motivos_incoherencia": [],
+        "P_elegido": 2,
+        "tiempo_utc": "2026-12-02T12:33:33.577493+00:00"
+      }
+    ],
+    "cvrplib": [
+      {
+        "archivo": "campanas/g2/calibracion_cvrplib/calibracion-20261202T121327093705Z.json",
+        "sha256": "2376e9725289bd1954f71114af32ad4a3d4b7a3347258791e863199687c93f2a",
+        "intento": 1,
+        "coherente": true,
+        "coherencia": 0.008217939535436702,
+        "motivos_incoherencia": [],
+        "P_elegido": 4,
+        "tiempo_utc": "2026-12-02T06:25:09.713122+00:00"
+      },
+      {
+        "archivo": "campanas/g2/calibracion_cvrplib/calibracion.json",
+        "sha256": "77a840bbdb277f78b253bdc9109411aa382700f2d25f2bab75d18ed843ff3282",
+        "intento": 2,
+        "coherente": true,
+        "coherencia": 0.007872105884783098,
+        "motivos_incoherencia": [],
+        "P_elegido": 1,
+        "tiempo_utc": "2026-12-02T12:37:40.995702+00:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "procedencia": "Auditoría CVRP, pilotos y evaluación ampliada del 18 de noviembre de 2026. Complementa datos/procedencia.json y los lotes locales.",
+  "instancias": [
+    "X-n101-k25", "X-n153-k22", "X-n270-k35",
+    "X-n186-k15", "X-n167-k10", "X-n200-k36", "X-n162-k11",
+    "X-n284-k15", "X-n298-k31", "X-n223-k34", "X-n214-k11",
+    "X-n367-k17", "X-n331-k15", "X-n327-k20", "X-n308-k13"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "tiempo_utc": "2026-12-02T15:12:22+00:00",
+  "motivos": [
+    {
+      "codigo": "hgs_def_infactible_a_20s",
+      "detalle": "ninguno de los dos niveles llega a 0.9 de factibilidad a 20 s en SP-500 validación (paso 2, I10): nivel 20 = 0.875 (14 de 16), calibrado = 0.875 (14 de 16)"
+    }
+  ]
+}

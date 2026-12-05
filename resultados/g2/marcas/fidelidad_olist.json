@@ -1,0 +1,111 @@
+{
+  "campana": "campanas/g2/fidelidad_olist",
+  "tiempo_utc": "2026-12-03T07:27:38+00:00",
+  "plan_sha256": "f236c65024982395da30caeac614baf0c764e9fbe16b23862f9c316d470ed267",
+  "bloques": {
+    "olist-sp-100-validation-004__s100004": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-000__s100000": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-001__s100001": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-007__s100007": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-006__s100006": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-004__s100004": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-000__s100000": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-006__s100006": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-002__s100002": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-005__s100005": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-003__s100003": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-005__s100005": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-100-validation-001__s100001": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-002__s100002": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-003__s100003": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    },
+    "olist-sp-500-validation-007__s100007": {
+      "repetir": [],
+      "marcar": [],
+      "ocupacion_no_medible": 1
+    }
+  },
+  "repetir": [],
+  "marcados": [],
+  "fraccion_marcados": 0.0,
+  "umbral_fraccion_marcados": 0.1,
+  "contaminada": false,
+  "por_motivo": {
+    "repetir": {},
+    "marcar": {}
+  },
+  "filas_ocupacion_no_medible": 16,
+  "umbrales": {
+    "umbral_ocupacion_previa": 0.06,
+    "segundos_verificacion_previa": 60,
+    "disco_min_gb": 15,
+    "ram_min_gb": 8,
+    "periodo_muestreo_s": 10,
+    "suspension_min_s": 2,
+    "factor_sonda_lenta": 1.25,
+    "cpu_pared_min": 0.85,
+    "fraccion_marcados_max_g2": 0.1,
+    "margen_ocupacion_procesadores": 1.5,
+    "segundos_min_ocupacion": 2.0,
+    "provisionales": true
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "estado": "calculado",
+  "receta": "registro c6 del protocolo (nota de la revisión 3.5: con las lecturas de 6 s certificadas, sección 11.2.9)",
+  "descriptivo": true,
+  "motivo": "D-1 (decisión del autor del 24/11/2026) y enmienda c10.25 (02/12/2026): SP-100 y SP-500 tienen 128 instancias de prueba cada uno (256 con D-1), fijadas por calendario y no por σ, así que σ es solo un dato descriptivo y no dispara ninguna ampliación ni decisión",
+  "campana": "campanas/g2/fidelidad_olist",
+  "plan_sha256": "f236c65024982395da30caeac614baf0c764e9fbe16b23862f9c316d470ed267",
+  "nivel": "calibrada",
+  "brazos": {
+    "controles": [
+      "hgs+cal",
+      "rc8-hgs+cal"
+    ],
+    "receta": "km8-hgs+cal",
+    "descriptivo": "db8-hgs+cal"
+  },
+  "punto_s": 6.0,
+  "referencia_s": 20.0,
+  "estratos": [
+    "sp-100",
+    "sp-500"
+  ],
+  "referencias": {
+    "olist-sp-100-validation-000": 103499.70005226135,
+    "olist-sp-100-validation-001": 147162.89999695122,
+    "olist-sp-100-validation-002": 94282.09983205795,
+    "olist-sp-100-validation-003": 82689.79951477051,
+    "olist-sp-100-validation-004": 114039.1997680664,
+    "olist-sp-100-validation-005": 80505.00008010864,
+    "olist-sp-100-validation-006": 91184.79985046387,
+    "olist-sp-100-validation-007": 87569.59981918335,
+    "olist-sp-500-validation-000": 331984.7987717539,
+    "olist-sp-500-validation-001": 311871.09963846207,
+    "olist-sp-500-validation-002": 337536.09868323803,
+    "olist-sp-500-validation-003": 322628.49991226196,
+    "olist-sp-500-validation-004": 487798.8998570442,
+    "olist-sp-500-validation-005": 364576.39963042736,
+    "olist-sp-500-validation-006": 356876.40029621124,
+    "olist-sp-500-validation-007": 380268.00103569025
+  },
+  "contrastes": [
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km8-hgs+cal",
+      "control": "hgs+cal",
+      "papel": "receta_c6",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.15177279941229202,
+      "media_pp": -0.05247220986992762,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-100-validation-000",
+          "replica": 100000,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-001",
+          "replica": 100001,
+          "d_pp": -0.3324888947704441
+        },
+        {
+          "instancia": "olist-sp-100-validation-002",
+          "replica": 100002,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-003",
+          "replica": 100003,
+          "d_pp": -0.05236481582739927
+        },
+        {
+          "instancia": "olist-sp-100-validation-004",
+          "replica": 100004,
+          "d_pp": -0.203702098138292
+        },
+        {
+          "instancia": "olist-sp-100-validation-005",
+          "replica": 100005,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-006",
+          "replica": 100006,
+          "d_pp": 0.16877812977671436
+        },
+        {
+          "instancia": "olist-sp-100-validation-007",
+          "replica": 100007,
+          "d_pp": 0.0
+        }
+      ]
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "km8-hgs+cal",
+      "control": "rc8-hgs+cal",
+      "papel": "receta_c6",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.23524666871027958,
+      "media_pp": -0.020011489412782857,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-100-validation-000",
+          "replica": 100000,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-001",
+          "replica": 100001,
+          "d_pp": -0.5307037802410486
+        },
+        {
+          "instancia": "olist-sp-100-validation-002",
+          "replica": 100002,
+          "d_pp": -1.618418732363125e-08
+        },
+        {
+          "instancia": "olist-sp-100-validation-003",
+          "replica": 100003,
+          "d_pp": 0.2712548000604942
+        },
+        {
+          "instancia": "olist-sp-100-validation-004",
+          "replica": 100004,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-005",
+          "replica": 100005,
+          "d_pp": -0.08198248555990606
+        },
+        {
+          "instancia": "olist-sp-100-validation-006",
+          "replica": 100006,
+          "d_pp": 0.16877812977671436
+        },
+        {
+          "instancia": "olist-sp-100-validation-007",
+          "replica": 100007,
+          "d_pp": 0.01256143684567057
+        }
+      ]
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db8-hgs+cal",
+      "control": "hgs+cal",
+      "papel": "descriptivo_db8",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.08313787196110499,
+      "media_pp": -0.021104905671537333,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-100-validation-000",
+          "replica": 100000,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-001",
+          "replica": 100001,
+          "d_pp": 0.08758980742680222
+        },
+        {
+          "instancia": "olist-sp-100-validation-002",
+          "replica": 100002,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-003",
+          "replica": 100003,
+          "d_pp": -0.05272719863331776
+        },
+        {
+          "instancia": "olist-sp-100-validation-004",
+          "replica": 100004,
+          "d_pp": -0.203702098138292
+        },
+        {
+          "instancia": "olist-sp-100-validation-005",
+          "replica": 100005,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-006",
+          "replica": 100006,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-007",
+          "replica": 100007,
+          "d_pp": 2.439725088621003e-07
+        }
+      ]
+    },
+    {
+      "estrato": "sp-100",
+      "tratamiento": "db8-hgs+cal",
+      "control": "rc8-hgs+cal",
+      "papel": "descriptivo_db8",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.11431029021684956,
+      "media_pp": 0.011355814785607432,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-100-validation-000",
+          "replica": 100000,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-001",
+          "replica": 100001,
+          "d_pp": -0.11062507804380228
+        },
+        {
+          "instancia": "olist-sp-100-validation-002",
+          "replica": 100002,
+          "d_pp": -1.618418732363125e-08
+        },
+        {
+          "instancia": "olist-sp-100-validation-003",
+          "replica": 100003,
+          "d_pp": 0.2708924172545757
+        },
+        {
+          "instancia": "olist-sp-100-validation-004",
+          "replica": 100004,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-005",
+          "replica": 100005,
+          "d_pp": -0.08198248555990606
+        },
+        {
+          "instancia": "olist-sp-100-validation-006",
+          "replica": 100006,
+          "d_pp": 0.0
+        },
+        {
+          "instancia": "olist-sp-100-validation-007",
+          "replica": 100007,
+          "d_pp": 0.012561680818179433
+        }
+      ]
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "km8-hgs+cal",
+      "control": "hgs+cal",
+      "papel": "receta_c6",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.8647080604542235,
+      "media_pp": 0.43302594650655446,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-500-validation-000",
+          "replica": 100000,
+          "d_pp": 0.46095449551120105
+        },
+        {
+          "instancia": "olist-sp-500-validation-001",
+          "replica": 100001,
+          "d_pp": 0.15188972386324107
+        },
+        {
+          "instancia": "olist-sp-500-validation-002",
+          "replica": 100002,
+          "d_pp": 0.29419089703210943
+        },
+        {
+          "instancia": "olist-sp-500-validation-003",
+          "replica": 100003,
+          "d_pp": -1.043180878331218
+        },
+        {
+          "instancia": "olist-sp-500-validation-004",
+          "replica": 100004,
+          "d_pp": 0.07451840377201702
+        },
+        {
+          "instancia": "olist-sp-500-validation-005",
+          "replica": 100005,
+          "d_pp": 0.9472912959543223
+        },
+        {
+          "instancia": "olist-sp-500-validation-006",
+          "replica": 100006,
+          "d_pp": 2.029694121883252
+        },
+        {
+          "instancia": "olist-sp-500-validation-007",
+          "replica": 100007,
+          "d_pp": 0.5488495123675108
+        }
+      ]
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "km8-hgs+cal",
+      "control": "rc8-hgs+cal",
+      "papel": "receta_c6",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 1.2818814887483618,
+      "media_pp": 0.47052915013359176,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-500-validation-000",
+          "replica": 100000,
+          "d_pp": -2.3660424735340024
+        },
+        {
+          "instancia": "olist-sp-500-validation-001",
+          "replica": 100001,
+          "d_pp": 1.7311637738363084
+        },
+        {
+          "instancia": "olist-sp-500-validation-002",
+          "replica": 100002,
+          "d_pp": 1.1076448349687018
+        },
+        {
+          "instancia": "olist-sp-500-validation-003",
+          "replica": 100003,
+          "d_pp": -0.05179319206514155
+        },
+        {
+          "instancia": "olist-sp-500-validation-004",
+          "replica": 100004,
+          "d_pp": 0.7794604683935891
+        },
+        {
+          "instancia": "olist-sp-500-validation-005",
+          "replica": 100005,
+          "d_pp": 0.8131903274473995
+        },
+        {
+          "instancia": "olist-sp-500-validation-006",
+          "replica": 100006,
+          "d_pp": 0.30612812437478265
+        },
+        {
+          "instancia": "olist-sp-500-validation-007",
+          "replica": 100007,
+          "d_pp": 1.4444813376470966
+        }
+      ]
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "db8-hgs+cal",
+      "control": "hgs+cal",
+      "papel": "descriptivo_db8",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 0.7502238188903768,
+      "media_pp": 0.7060486910672958,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-500-validation-000",
+          "replica": 100000,
+          "d_pp": 0.28432019712587575
+        },
+        {
+          "instancia": "olist-sp-500-validation-001",
+          "replica": 100001,
+          "d_pp": 0.5493297226736527
+        },
+        {
+          "instancia": "olist-sp-500-validation-002",
+          "replica": 100002,
+          "d_pp": -0.22101324629220098
+        },
+        {
+          "instancia": "olist-sp-500-validation-003",
+          "replica": 100003,
+          "d_pp": -0.14226874281535462
+        },
+        {
+          "instancia": "olist-sp-500-validation-004",
+          "replica": 100004,
+          "d_pp": 0.6598617225160419
+        },
+        {
+          "instancia": "olist-sp-500-validation-005",
+          "replica": 100005,
+          "d_pp": 1.260339465659377
+        },
+        {
+          "instancia": "olist-sp-500-validation-006",
+          "replica": 100006,
+          "d_pp": 1.8987528821271749
+        },
+        {
+          "instancia": "olist-sp-500-validation-007",
+          "replica": 100007,
+          "d_pp": 1.3590675275438002
+        }
+      ]
+    },
+    {
+      "estrato": "sp-500",
+      "tratamiento": "db8-hgs+cal",
+      "control": "rc8-hgs+cal",
+      "papel": "descriptivo_db8",
+      "estado": "estimado",
+      "n": 8,
+      "sigma_pp": 1.506682966264286,
+      "media_pp": 0.7435518946943331,
+      "pares_excluidos_infactibles": 0,
+      "pares_excluidos_32b": 0,
+      "pares_sin_fila": 0,
+      "d": [
+        {
+          "instancia": "olist-sp-500-validation-000",
+          "replica": 100000,
+          "d_pp": -2.5426767719193277
+        },
+        {
+          "instancia": "olist-sp-500-validation-001",
+          "replica": 100001,
+          "d_pp": 2.12860377264672
+        },
+        {
+          "instancia": "olist-sp-500-validation-002",
+          "replica": 100002,
+          "d_pp": 0.5924406916443914
+        },
+        {
+          "instancia": "olist-sp-500-validation-003",
+          "replica": 100003,
+          "d_pp": 0.8491189434507218
+        },
+        {
+          "instancia": "olist-sp-500-validation-004",
+          "replica": 100004,
+          "d_pp": 1.364803787137614
+        },
+        {
+          "instancia": "olist-sp-500-validation-005",
+          "replica": 100005,
+          "d_pp": 1.1262384971524542
+        },
+        {
+          "instancia": "olist-sp-500-validation-006",
+          "replica": 100006,
+          "d_pp": 0.17518688461870546
+        },
+        {
+          "instancia": "olist-sp-500-validation-007",
+          "replica": 100007,
+          "d_pp": 2.254699352823386
+        }
+      ]
+    }
+  ],
+  "mayor_sigma_pp": 1.2818814887483618,
+  "algun_no_estimable": false,
+  "tiempo_utc": "2026-12-03T07:51:27+00:00"
+}

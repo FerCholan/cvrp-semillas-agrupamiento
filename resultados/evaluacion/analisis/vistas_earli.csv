@@ -1,0 +1,259 @@
+vista,subconjunto,banco,estrato,t,brazo,n_comun,media_brecha_pct,victorias,empates,derrotas
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,hgs,29,23.625692,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,km8-hgs,29,21.21833,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,db8-hgs,29,27.720186,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,rc8-hgs,29,25.744462,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,hgs+cal,29,4.185776,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,km8-hgs+cal,29,4.020976,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,acs,29,5.26878,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,km1-acs,29,5.526518,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,db1-acs,29,5.616718,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,2.0,rc1-acs,29,5.973835,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,km8-hgs vs hgs,,,19,3,14
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,db8-hgs vs hgs,,,14,4,18
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,rc8-hgs vs hgs,,,18,3,15
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,hgs+cal vs hgs,,,27,1,8
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,km8-hgs+cal vs hgs,,,25,0,11
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,acs vs hgs,,,6,0,30
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,km1-acs vs hgs,,,8,0,28
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,db1-acs vs hgs,,,6,0,30
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,2.0,rc1-acs vs hgs,,,6,0,30
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,hgs,29,1.294227,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,km8-hgs,29,1.138105,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,db8-hgs,29,1.183877,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,rc8-hgs,29,1.230109,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,hgs+cal,29,1.010733,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,km8-hgs+cal,29,0.987079,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,acs,29,4.433169,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,km1-acs,29,4.488985,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,db1-acs,29,4.703941,,,
+subconjunto_comun_factible,curvas_sin_rs8,cvrplib,X,8.0,rc1-acs,29,4.791384,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,km8-hgs vs hgs,,,24,3,9
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,db8-hgs vs hgs,,,23,2,11
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,rc8-hgs vs hgs,,,20,1,15
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,hgs+cal vs hgs,,,24,1,11
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,km8-hgs+cal vs hgs,,,22,3,11
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,acs vs hgs,,,3,0,33
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,km1-acs vs hgs,,,3,1,32
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,db1-acs vs hgs,,,3,0,33
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,cvrplib,X,8.0,rc1-acs vs hgs,,,3,0,33
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,hgs+cal,31,0.308134,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,km8-hgs+cal,31,0.240102,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,db8-hgs+cal,31,0.359842,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,rc8-hgs+cal,31,0.358143,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,acs,31,4.516448,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,km1-acs,31,3.933624,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,db1-acs,31,4.241878,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,1.0,rc1-acs,31,4.23956,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,km8-hgs+cal vs hgs+cal,,,10,2,20
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,db8-hgs+cal vs hgs+cal,,,12,2,18
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,rc8-hgs+cal vs hgs+cal,,,15,3,14
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,acs vs hgs+cal,,,0,1,31
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,km1-acs vs hgs+cal,,,0,1,31
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,db1-acs vs hgs+cal,,,0,1,31
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,1.0,rc1-acs vs hgs+cal,,,0,1,31
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,hgs+cal,31,-0.186118,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,km8-hgs+cal,31,-0.130826,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,db8-hgs+cal,31,-0.089022,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,rc8-hgs+cal,31,-0.106225,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,acs,31,3.141695,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,km1-acs,31,2.836037,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,db1-acs,31,2.657722,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-100,6.0,rc1-acs,31,2.565555,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,km8-hgs+cal vs hgs+cal,,,6,10,16
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,db8-hgs+cal vs hgs+cal,,,9,15,8
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,rc8-hgs+cal vs hgs+cal,,,3,13,16
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,acs vs hgs+cal,,,0,0,32
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,km1-acs vs hgs+cal,,,1,0,31
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,db1-acs vs hgs+cal,,,0,0,32
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-100,6.0,rc1-acs vs hgs+cal,,,0,0,32
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,hgs+cal,22,11.992299,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,km8-hgs+cal,22,9.179443,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,db8-hgs+cal,22,9.581394,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,rc8-hgs+cal,22,7.945749,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,acs,22,12.600083,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,km1-acs,22,15.845614,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,db1-acs,22,16.668075,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,1.0,rc1-acs,22,12.979451,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,km8-hgs+cal vs hgs+cal,,,23,4,5
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,db8-hgs+cal vs hgs+cal,,,21,4,7
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,rc8-hgs+cal vs hgs+cal,,,24,4,4
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,acs vs hgs+cal,,,11,8,13
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,km1-acs vs hgs+cal,,,7,6,19
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,db1-acs vs hgs+cal,,,11,5,16
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,1.0,rc1-acs vs hgs+cal,,,12,8,12
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,hgs+cal,23,3.626839,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,km8-hgs+cal,23,3.849467,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,db8-hgs+cal,23,4.32577,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,rc8-hgs+cal,23,3.412344,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,acs,23,10.325349,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,km1-acs,23,10.770303,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,db1-acs,23,10.68948,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,rio-500,6.0,rc1-acs,23,9.943592,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,km8-hgs+cal vs hgs+cal,,,15,4,13
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,db8-hgs+cal vs hgs+cal,,,13,4,15
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,rc8-hgs+cal vs hgs+cal,,,19,3,10
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,acs vs hgs+cal,,,3,7,22
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,km1-acs vs hgs+cal,,,4,5,23
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,db1-acs vs hgs+cal,,,5,5,22
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,rio-500,6.0,rc1-acs vs hgs+cal,,,3,7,22
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,hgs+cal,127,0.402351,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,km8-hgs+cal,127,0.37472,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,db8-hgs+cal,127,0.401556,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,rc8-hgs+cal,127,0.414185,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,acs,127,3.691258,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,km1-acs,127,3.568304,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,db1-acs,127,3.645775,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,1.0,rc1-acs,127,3.496434,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,km8-hgs+cal vs hgs+cal,,,63,3,62
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,db8-hgs+cal vs hgs+cal,,,61,4,63
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,rc8-hgs+cal vs hgs+cal,,,60,5,63
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,acs vs hgs+cal,,,1,0,127
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,km1-acs vs hgs+cal,,,1,0,127
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,db1-acs vs hgs+cal,,,1,0,127
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,1.0,rc1-acs vs hgs+cal,,,2,0,126
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,hgs+cal,128,-0.0661,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,km8-hgs+cal,128,-0.061754,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,db8-hgs+cal,128,-0.059939,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,rc8-hgs+cal,128,-0.032372,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,acs,128,2.267544,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,km1-acs,128,2.217837,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,db1-acs,128,2.237792,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-100,6.0,rc1-acs,128,2.180353,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,km8-hgs+cal vs hgs+cal,,,31,60,37
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,db8-hgs+cal vs hgs+cal,,,38,47,43
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,rc8-hgs+cal vs hgs+cal,,,30,47,51
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,acs vs hgs+cal,,,0,0,128
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,km1-acs vs hgs+cal,,,0,0,128
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,db1-acs vs hgs+cal,,,0,0,128
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-100,6.0,rc1-acs vs hgs+cal,,,0,0,128
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,hgs+cal,86,11.141863,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,km8-hgs+cal,86,8.210377,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,db8-hgs+cal,86,8.79644,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,rc8-hgs+cal,86,7.871979,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,acs,86,14.001149,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,km1-acs,86,14.726555,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,db1-acs,86,16.499264,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,1.0,rc1-acs,86,14.503045,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,km8-hgs+cal vs hgs+cal,,,100,8,20
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,db8-hgs+cal vs hgs+cal,,,101,5,22
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,rc8-hgs+cal vs hgs+cal,,,104,8,16
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,acs vs hgs+cal,,,32,23,73
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,km1-acs vs hgs+cal,,,42,15,71
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,db1-acs vs hgs+cal,,,34,17,77
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,1.0,rc1-acs vs hgs+cal,,,30,20,78
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,hgs+cal,104,4.009394,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,km8-hgs+cal,104,4.325986,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,db8-hgs+cal,104,4.47534,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,rc8-hgs+cal,104,4.180908,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,acs,104,12.065003,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,km1-acs,104,12.002657,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,db1-acs,104,13.272675,,,
+subconjunto_comun_factible,curvas_sin_rs8,olist,sp-500,6.0,rc1-acs,104,12.345635,,,
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,km8-hgs+cal vs hgs+cal,,,58,8,62
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,db8-hgs+cal vs hgs+cal,,,54,5,69
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,rc8-hgs+cal vs hgs+cal,,,63,8,57
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,acs vs hgs+cal,,,10,13,105
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,km1-acs vs hgs+cal,,,13,10,105
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,db1-acs vs hgs+cal,,,11,12,105
+jerarquica_factibilidad_luego_costo,curvas_sin_rs8,olist,sp-500,6.0,rc1-acs vs hgs+cal,,,12,11,105
+subconjunto_comun_factible,hgs_def_y_nn1,cvrplib,X,2.0,hgs,36,19.688408,,,
+subconjunto_comun_factible,hgs_def_y_nn1,cvrplib,X,2.0,nn1-hgs,36,3.458462,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,cvrplib,X,2.0,nn1-hgs vs hgs,,,20,0,16
+subconjunto_comun_factible,hgs_def_y_nn1,cvrplib,X,8.0,hgs,36,1.251236,,,
+subconjunto_comun_factible,hgs_def_y_nn1,cvrplib,X,8.0,nn1-hgs,36,1.157461,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,cvrplib,X,8.0,nn1-hgs vs hgs,,,21,1,14
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-100,1.0,hgs+cal,31,0.308134,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-100,1.0,nn1-hgs+cal,31,0.296314,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,rio-100,1.0,nn1-hgs+cal vs hgs+cal,,,13,3,16
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-100,6.0,hgs+cal,32,-0.316241,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-100,6.0,nn1-hgs+cal,32,-0.160357,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,rio-100,6.0,nn1-hgs+cal vs hgs+cal,,,4,15,13
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-500,1.0,hgs+cal,22,11.992299,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-500,1.0,nn1-hgs+cal,22,15.545816,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,rio-500,1.0,nn1-hgs+cal vs hgs+cal,,,14,7,11
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-500,6.0,hgs+cal,23,3.626839,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,rio-500,6.0,nn1-hgs+cal,23,5.255519,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,rio-500,6.0,nn1-hgs+cal vs hgs+cal,,,13,6,13
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-100,1.0,hgs+cal,127,0.402351,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-100,1.0,nn1-hgs+cal,127,0.355056,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,sp-100,1.0,nn1-hgs+cal vs hgs+cal,,,63,5,60
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-100,6.0,hgs+cal,128,-0.0661,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-100,6.0,nn1-hgs+cal,128,-0.067083,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,sp-100,6.0,nn1-hgs+cal vs hgs+cal,,,42,51,35
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-500,1.0,hgs+cal,93,11.3687,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-500,1.0,nn1-hgs+cal,93,12.93357,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,sp-500,1.0,nn1-hgs+cal vs hgs+cal,,,66,14,48
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-500,6.0,hgs+cal,106,4.0243,,,
+subconjunto_comun_factible,hgs_def_y_nn1,olist,sp-500,6.0,nn1-hgs+cal,106,4.648534,,,
+jerarquica_factibilidad_luego_costo,hgs_def_y_nn1,olist,sp-500,6.0,nn1-hgs+cal vs hgs+cal,,,54,14,60
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,2.0,hgs,36,19.688408,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,2.0,km8-hgs,36,17.65212,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,2.0,db8-hgs,36,22.907678,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,2.0,rc8-hgs,36,21.290974,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,2.0,km8-hgs vs hgs,,,19,3,14
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,2.0,db8-hgs vs hgs,,,14,4,18
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,2.0,rc8-hgs vs hgs,,,18,3,15
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,8.0,hgs,36,1.251236,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,8.0,km8-hgs,36,1.106135,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,8.0,db8-hgs,36,1.181455,,,
+subconjunto_comun_factible,hgs_dosis_8,cvrplib,X,8.0,rc8-hgs,36,1.206787,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,8.0,km8-hgs vs hgs,,,24,3,9
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,8.0,db8-hgs vs hgs,,,23,2,11
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,cvrplib,X,8.0,rc8-hgs vs hgs,,,20,1,15
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,1.0,hgs+cal,31,0.308134,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,1.0,km8-hgs+cal,31,0.240102,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,1.0,db8-hgs+cal,31,0.359842,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,1.0,rc8-hgs+cal,31,0.358143,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,1.0,km8-hgs+cal vs hgs+cal,,,10,2,20
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,1.0,db8-hgs+cal vs hgs+cal,,,12,2,18
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,1.0,rc8-hgs+cal vs hgs+cal,,,15,3,14
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,6.0,hgs+cal,32,-0.316241,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,6.0,km8-hgs+cal,32,-0.263234,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,6.0,db8-hgs+cal,32,-0.222192,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-100,6.0,rc8-hgs+cal,32,-0.026283,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,6.0,km8-hgs+cal vs hgs+cal,,,6,10,16
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,6.0,db8-hgs+cal vs hgs+cal,,,9,15,8
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-100,6.0,rc8-hgs+cal vs hgs+cal,,,3,13,16
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,1.0,hgs+cal,22,11.992299,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,1.0,km8-hgs+cal,22,9.179443,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,1.0,db8-hgs+cal,22,9.581394,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,1.0,rc8-hgs+cal,22,7.945749,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,1.0,km8-hgs+cal vs hgs+cal,,,23,4,5
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,1.0,db8-hgs+cal vs hgs+cal,,,21,4,7
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,1.0,rc8-hgs+cal vs hgs+cal,,,24,4,4
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,6.0,hgs+cal,23,3.626839,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,6.0,km8-hgs+cal,23,3.849467,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,6.0,db8-hgs+cal,23,4.32577,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,rio-500,6.0,rc8-hgs+cal,23,3.412344,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,6.0,km8-hgs+cal vs hgs+cal,,,15,4,13
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,6.0,db8-hgs+cal vs hgs+cal,,,13,4,15
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,rio-500,6.0,rc8-hgs+cal vs hgs+cal,,,19,3,10
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,1.0,hgs+cal,127,0.402351,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,1.0,km8-hgs+cal,127,0.37472,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,1.0,db8-hgs+cal,127,0.401556,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,1.0,rc8-hgs+cal,127,0.414185,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,1.0,km8-hgs+cal vs hgs+cal,,,63,3,62
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,1.0,db8-hgs+cal vs hgs+cal,,,61,4,63
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,1.0,rc8-hgs+cal vs hgs+cal,,,60,5,63
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,6.0,hgs+cal,128,-0.0661,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,6.0,km8-hgs+cal,128,-0.061754,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,6.0,db8-hgs+cal,128,-0.059939,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-100,6.0,rc8-hgs+cal,128,-0.032372,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,6.0,km8-hgs+cal vs hgs+cal,,,31,60,37
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,6.0,db8-hgs+cal vs hgs+cal,,,38,47,43
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-100,6.0,rc8-hgs+cal vs hgs+cal,,,30,47,51
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,1.0,hgs+cal,93,11.3687,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,1.0,km8-hgs+cal,93,8.285695,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,1.0,db8-hgs+cal,93,8.921605,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,1.0,rc8-hgs+cal,93,7.90108,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,1.0,km8-hgs+cal vs hgs+cal,,,100,8,20
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,1.0,db8-hgs+cal vs hgs+cal,,,101,5,22
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,1.0,rc8-hgs+cal vs hgs+cal,,,104,8,16
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,6.0,hgs+cal,106,4.0243,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,6.0,km8-hgs+cal,106,4.349625,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,6.0,db8-hgs+cal,106,4.490622,,,
+subconjunto_comun_factible,hgs_dosis_8,olist,sp-500,6.0,rc8-hgs+cal,106,4.206489,,,
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,6.0,km8-hgs+cal vs hgs+cal,,,58,8,62
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,6.0,db8-hgs+cal vs hgs+cal,,,54,5,69
+jerarquica_factibilidad_luego_costo,hgs_dosis_8,olist,sp-500,6.0,rc8-hgs+cal vs hgs+cal,,,63,8,57

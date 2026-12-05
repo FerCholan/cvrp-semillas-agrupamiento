@@ -1,0 +1,9 @@
+{
+  "tiempo_utc": "2026-12-02T12:37:41+00:00",
+  "motivos": [
+    {
+      "codigo": "p_menor_que_2",
+      "detalle": "P de cvrplib = 1"
+    }
+  ]
+}
